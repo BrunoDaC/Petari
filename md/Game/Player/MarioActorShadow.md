@@ -1,5 +1,7 @@
 # main/Game/Player/MarioActorShadow
 
+**Source Path:** `src/Game/Player/MarioActorShadow.cpp`
+
 ## Functions
 
 | Name | Address | Match % |

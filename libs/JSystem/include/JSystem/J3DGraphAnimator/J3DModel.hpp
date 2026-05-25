@@ -66,6 +66,7 @@ public:
     virtual void calcDiffTexMtx();
     virtual void viewCalc();
     virtual ~J3DModel();
+    virtual int getDrawMtx(int);
 
     J3DModelData* getModelData() { return mModelData; }
 

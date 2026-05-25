@@ -40,6 +40,7 @@ public:
     virtual const TVec3f& getGravityVec() const;
     virtual void addVelocity(const TVec3f& rVelocity);
     virtual void addVelocity(const TVec3f& rVelocity, f32);
+    virtual f32 getWaterEdgeDist() const;
 
 
     bool checkWaterCube(bool);
